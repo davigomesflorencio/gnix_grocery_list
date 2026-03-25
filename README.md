@@ -1,3 +1,8 @@
+<div>
+<img src="screenshots/photo.jpeg" alt="drawing" style="width:auto;"/>
+
+</div>
+
 # Gnix Grocery List 🛒
 
 A modern, intuitive grocery list application built for iOS using the latest Apple technologies. This project focuses on a clean user experience with persistent storage and interactive onboarding.
